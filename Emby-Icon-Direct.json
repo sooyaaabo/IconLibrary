@@ -1,6 +1,6 @@
 {
     "name": "恩秀Emby图标库",
-    "description": "作者：sooyaaabo｜更新时间：2026-12-10 00:00｜本图标库中部分图标来源于TFEL-Emby图标库或基于其进行二次创作，特此说明",
+    "description": "作者：sooyaaabo｜更新时间：2026-12-13 22:00｜本图标库中部分图标来源于TFEL-Emby图标库或基于其进行二次创作，特此说明",
     "icons": [
         {
             "name": "AList",
@@ -1945,6 +1945,14 @@
         {
             "name": "NiuBi",
             "url": "https://icon.103516.xyz/Emby/NiuBi-04.png"
+        },
+        {
+            "name": "NON",
+            "url": "https://icon.103516.xyz/Emby/NONEmby.png"
+        },
+        {
+            "name": "NON mini",
+            "url": "https://icon.103516.xyz/Emby/NONminiEmby.png"
         },
         {
             "name": "NookReel XingMu",
