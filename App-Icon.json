@@ -1,6 +1,6 @@
 {
     "name": "恩秀App图标库",
-    "description": "作者：sooyaaabo｜更新时间：2026-12-13 20:00",
+    "description": "作者：sooyaaabo｜更新时间：2026-12-17 22:00",
     "icons": [
         {
             "name": "Loon",
@@ -619,6 +619,10 @@
             "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/MaFengWo.png"
         },
         {
+            "name": "H Rewards HuaZhuHui",
+            "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/H_Rewards.png"
+        },
+        {
             "name": "58TongCheng",
             "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/58TongCheng.png"
         },
@@ -1077,6 +1081,14 @@
         {
             "name": "LuckinCoffee RuiXingKaFei",
             "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/LuckinCoffee.png"
+        },
+        {
+            "name": "McDonalds MaiDangLao",
+            "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/McDonalds.png"
+        },
+        {
+            "name": "StarbucksChina XingBaKeZhongGuo",
+            "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/StarbucksChina.png"
         },
         {
             "name": "Keep",
