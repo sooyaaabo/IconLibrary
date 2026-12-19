@@ -1,6 +1,6 @@
 {
     "name": "恩秀App图标库",
-    "description": "作者：sooyaaabo｜更新时间：2026-12-17 22:00",
+    "description": "作者：sooyaaabo｜更新时间：2026-12-19 11:00",
     "icons": [
         {
             "name": "Loon",
@@ -269,6 +269,34 @@
         {
             "name": "TestFlight",
             "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/TestFlight-04.png"
+        },
+        {
+            "name": "AltStore",
+            "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/AltStore-01.png"
+        },
+        {
+            "name": "AltStore",
+            "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/AltStore-02.png"
+        },
+        {
+            "name": "AltStore",
+            "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/AltStore-03.png"
+        },
+        {
+            "name": "AltStore",
+            "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/AltStore-04.png"
+        },
+        {
+            "name": "AltStore",
+            "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/AltStore-05.png"
+        },
+        {
+            "name": "AltStore",
+            "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/AltStore-06.png"
+        },
+        {
+            "name": "LiveContainer",
+            "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/LiveContainer.png"
         },
         {
             "name": "AppleWeather",
