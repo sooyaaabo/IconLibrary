@@ -1,6 +1,6 @@
 {
     "name": "恩秀Emby图标库",
-    "description": "作者：sooyaaabo｜更新时间：2026-12-19 16:00｜本图标库中部分图标来源于TFEL-Emby图标库或基于其进行二次创作，特此说明",
+    "description": "作者：sooyaaabo｜更新时间：2026-12-26 10:00｜本图标库中部分图标来源于TFEL-Emby图标库或基于其进行二次创作，特此说明",
     "icons": [
         {
             "name": "AList",
@@ -669,6 +669,10 @@
         {
             "name": "EmbyClub MaoXiong",
             "url": "https://icon.103516.xyz/Emby/EmbyClub-03.png"
+        },
+        {
+            "name": "EmbyHub",
+            "url": "https://icon.103516.xyz/Emby/EmbyHub.png"
         },
         {
             "name": "EmbyPlus ZhiPianRen",
