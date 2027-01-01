@@ -1,6 +1,6 @@
 {
     "name": "恩秀Emby图标库",
-    "description": "作者：sooyaaabo｜更新时间：2026-12-30 20:00｜本图标库中部分图标来源于TFEL-Emby图标库或基于其进行二次创作，特此说明",
+    "description": "作者：sooyaaabo｜更新时间：2027-01-01 22:00｜本图标库中部分图标来源于TFEL-Emby图标库或基于其进行二次创作，特此说明",
     "icons": [
         {
             "name": "AList",
@@ -1639,6 +1639,10 @@
             "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/MaoyanEmby-02.png"
         },
         {
+            "name": "Marmot",
+            "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/MarmotMedia.png"
+        },
+        {
             "name": "MaiDangLao MDL",
             "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/MDLEmby-01.png"
         },
@@ -1717,6 +1721,10 @@
         {
             "name": "MICU",
             "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/MICU.png"
+        },
+        {
+            "name": "MiHaHa",
+            "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/MihahaEmby.png"
         },
         {
             "name": "Milk SiJi",
